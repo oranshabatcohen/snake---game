@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="A classic Snake game with modern features - responsive, touch-enabled, with score tracking.">
+    <meta name="theme-color" content="#0f0f23">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Snake Game">
+    <meta property="og:description" content="Play the classic Snake game with modern features!">
+    <meta property="og:type" content="website">
+
+    <title>Snake Game</title>
+
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐍</text></svg>">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Title -->
+        <h1 class="game-title">SNAKE</h1>
+
+        <!-- Score Board -->
+        <div class="score-board">
+            <div class="score-item score-item--current">
+                Score: <span class="score-value" id="score">0</span>
+            </div>
+            <div class="score-item score-item--high">
+                Best: <span class="score-value" id="highScore">0</span>
+            </div>
+        </div>
+
+        <!-- Game Canvas -->
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="speed-indicator">
+                Speed: <span id="speedValue">0%</span>
+            </div>
+        </div>
+
+        <!-- Instructions (Desktop) -->
+        <div class="instructions instructions--desktop">
+            <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or
+            <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> to move
+            &bull;
+            <kbd>Space</kbd> to pause
+        </div>
+
+        <!-- Instructions (Mobile) -->
+        <div class="instructions instructions--mobile">
+            Swipe or use buttons to move
+        </div>
+
+        <!-- Touch Controls (Mobile) -->
+        <div class="touch-controls">
+            <div class="touch-controls-row">
+                <button class="touch-btn touch-btn--placeholder" aria-hidden="true"></button>
+                <button class="touch-btn" id="btnUp" aria-label="Move up">↑</button>
+                <button class="touch-btn touch-btn--placeholder" aria-hidden="true"></button>
+            </div>
+            <div class="touch-controls-row">
+                <button class="touch-btn" id="btnLeft" aria-label="Move left">←</button>
+                <button class="touch-btn" id="btnDown" aria-label="Move down">↓</button>
+                <button class="touch-btn" id="btnRight" aria-label="Move right">→</button>
+            </div>
+            <button class="touch-btn touch-btn--pause" id="btnPause" aria-label="Pause game">
+                PAUSE
+            </button>
+        </div>
+    </div>
+
+    <!-- Game Over Overlay -->
+    <div class="game-over-overlay" id="gameOverOverlay">
+        <div class="game-over-content">
+            <h2>Game Over!</h2>
+            <p class="final-score">Final Score: <span id="finalScore">0</span></p>
+            <p class="new-record" id="newRecord" style="display: none;">New High Score!</p>
+            <button class="btn" onclick="restartGame()">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Game Script -->
+    <script src="js/game.js"></script>
+</body>
+</html>
