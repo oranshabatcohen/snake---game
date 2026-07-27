@@ -2,7 +2,7 @@
 
 A classic Snake game built with vanilla JavaScript, HTML5 Canvas, and CSS3. Features a modern neon aesthetic, responsive design, and mobile touch controls.
 
-**[Play the Game](https://YOUR_USERNAME.github.io/snake-game/)** *(Update this link after deployment)*
+**[Play the Game](https://oranshabatcohen.github.io/snake-game/)**
 
 ## Features
 
@@ -51,7 +51,7 @@ snake-game/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/snake-game.git
+   git clone https://github.com/oranshabatcohen/snake-game.git
    ```
 
 2. Open `index.html` in your browser, or use a local server:
@@ -77,7 +77,7 @@ snake-game/
 
 5. Click **Save**
 
-6. Your game will be live at `https://YOUR_USERNAME.github.io/snake-game/`
+6. Your game will be live at `https://oranshabatcohen.github.io/snake-game/`
 
 ## Browser Support
 
